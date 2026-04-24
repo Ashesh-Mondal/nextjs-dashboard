@@ -21,7 +21,8 @@
     "baseUrl": ".",
     "paths": {
       "@/*": ["./*"]
-    }
+    },
+    "allowImportingTsExtensions": true
   },
   "include": [
     "next-env.d.ts",
@@ -31,6 +32,6 @@
     "app/lib/placeholder-data.ts",
     "scripts/seed.js",
     ".next/dev/types/**/*.ts"
-  ],
+, "app/dashboard/page.jsx", "app/page.jsx", "app/layout.jsx", "app/ui/dashboard/sidenav.jsx"  ],
   "exclude": ["node_modules"]
 }

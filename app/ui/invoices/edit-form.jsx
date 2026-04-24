@@ -1,6 +1,5 @@
 'use client';
 
-import { CustomerField, InvoiceForm } from '@/app/lib/definitions';
 import {
   CheckIcon,
   ClockIcon,
@@ -13,9 +12,6 @@ import { Button } from '@/app/ui/button';
 export default function EditInvoiceForm({
   invoice,
   customers,
-}: {
-  invoice: InvoiceForm;
-  customers: CustomerField[];
 }) {
   return (
     <form>
